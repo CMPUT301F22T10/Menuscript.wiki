@@ -28,7 +28,7 @@ As a meal planner, I want to sort the list of ingredients by description, best b
 # View Recipes
 ![image](https://user-images.githubusercontent.com/90159688/195721888-e967a97c-d013-4b29-a41d-ffc683b2583b.png)
 * Scrollable list of existing recipes, top left icon to open view to select sort options. (Suggested change: recipes list only displays recipe name)
-* Click and drage recipe name to the right to open delete recipe option. 
+* Click and drag recipe name to the right to open delete recipe option. 
 * Click on recipe name to open dialog fragment display of recipe details (Suggested change: use new activity instead of dialog fragment.)
 ### User Story Points Covered
 US 02.04.01
