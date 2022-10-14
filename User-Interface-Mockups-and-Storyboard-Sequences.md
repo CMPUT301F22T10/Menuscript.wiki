@@ -1,3 +1,5 @@
+Link to the [full image](https://raw.githubusercontent.com/CMPUT301F22T10/Menuscript/master/doc/ui_mockup_draft2.jpg)
+
 # Main Menu 
 ![image](https://user-images.githubusercontent.com/90159688/195718442-878a61c1-e1d3-45a1-9266-f90765401b52.png) 
 
