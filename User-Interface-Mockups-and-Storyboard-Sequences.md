@@ -47,7 +47,6 @@ As a meal planner, I want to see a list of my recipes.
 
 US 02.08.01
 As a meal planner, I want to sort the list of recipes by title, preparation time, number of servings, or recipe category.
-# View Meal Plan
 
 ## Add/Edit Recipe
 ![image](https://user-images.githubusercontent.com/90159688/195723054-30ba3106-80fa-4a27-af52-0808af9b64e4.png)
@@ -63,6 +62,7 @@ As a meal planner, I want to add an ingredient to a recipe, with a brief descrip
 US 02.03.01
 As a meal planner, I want to delete an ingredient from a recipe.
 
+# View Meal Plan
 ![image](https://user-images.githubusercontent.com/90159688/195718931-6e702bf0-3790-45df-8130-18bd506bc12b.png)
 * App assumes one existing meal plan at a time, creating new meal plan replaces old one. (Suggested change: go directly to meal plan display, add button instead for user to create new meal plan)
 * Ingredient and recipes displays number of servings as multiplier
