@@ -12,10 +12,18 @@ Ingredient and Recipe categories?
 UML diagram expectation:
 - like assignment 1, expected to have associations, interfaces, for now. (until it gets too messy?) keep clean and clear (no overlapping lines, using different colours.) Dont just use a square, use UML format (but you can leave it blank).
 
+# Oct 29, 2022
+
 Comments from Project Part II
 
 CRC cards:
 Having attributes is not sufficient, main purpose of the CRC is to tell what the classes do. Last two classes having name Class doesnt makes sense. DB classes missing. Main activities missing. Ingredients needed in shoppingList class doesnt makes sense. I would recomment to make a new CRC from scratch for the next iteration.
 
 Product backlog:
-✘ Requirements noted for half-way checkpoint (did not display this aspect)
+- Requirements noted for half-way checkpoint (did not display this aspect)
+
+# Nov 1, 2022
+- implement intent testing, create use cases and checking for edge cases.
+- Live demo after reading week 
+- Object orientation design: UML should reflect entire project. Use different colours for entity class/ controller class/ interfaces. Use encapsulation. provide notes if you feel that you need to explain why you decided on what kind of associations. Consistent documentation. 
+-TA will look at repo  this Thursday approx 4pm to give feedback before deadline on Friday.
