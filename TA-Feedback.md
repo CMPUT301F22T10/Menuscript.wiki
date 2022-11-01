@@ -23,7 +23,9 @@ Product backlog:
 - Requirements noted for half-way checkpoint (did not display this aspect)
 
 # Nov 1, 2022
-- implement intent testing, create use cases and checking for edge cases.
+- address feedback from project part 2.
+- Implement intent testing, create use cases and checking for edge cases.
 - Live demo after reading week 
 - Object orientation design: UML should reflect entire project. Use different colours for entity class/ controller class/ interfaces. Use encapsulation. provide notes if you feel that you need to explain why you decided on what kind of associations. Consistent documentation. 
--TA will look at repo  this Thursday approx 4pm to give feedback before deadline on Friday.
+-TA will look at repo  this Thursday approx. 4pm to give feedback before deadline on Friday.
+-Project final includes a "sales pitch" and app demo for the class. 
