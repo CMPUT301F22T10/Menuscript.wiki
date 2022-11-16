@@ -29,3 +29,7 @@ Product backlog:
 - Object orientation design: UML should reflect entire project. Use different colours for entity class/ controller class/ interfaces. Use encapsulation. provide notes if you feel that you need to explain why you decided on what kind of associations. Consistent documentation. 
 -TA will look at repo  this Thursday approx. 4pm to give feedback before deadline on Friday.
 -Project final includes a "sales pitch" and app demo for the class. 
+
+# Nov 15, 2022
+TA feedback 
+- CRC cards, add link in wiki for TA to easily see. Need to upgrade for past halfway point.
