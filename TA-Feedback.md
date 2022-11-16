@@ -31,5 +31,9 @@ Product backlog:
 -Project final includes a "sales pitch" and app demo for the class. 
 
 # Nov 15, 2022
-TA feedback 
 - CRC cards, add link in wiki for TA to easily see. Need to upgrade for past halfway point.
+- need to include github action integration (lab8).
+- labels on recipes xml eg prep time. Also plus button on edit recipes pages is not intuitive, suggested change to submit button or something labeled. 
+- suggested add back button to main screen or more like a navigation bar for some activities so you can switch from ingredients to shopping list etc.
+- Create a new task in projects for ta feedback to show how feedback was addressed.
+- Think about a nice way to present the app.
