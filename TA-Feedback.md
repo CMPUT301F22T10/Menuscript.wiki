@@ -37,3 +37,8 @@ Product backlog:
 - suggested add back button to main screen or more like a navigation bar for some activities so you can switch from ingredients to shopping list etc.
 - Create a new task in projects for ta feedback to show how feedback was addressed.
 - Think about a nice way to present the app.
+
+# Nov 22, 2022
+
+- Demo next week, slides with video of app function? Check TA notes in discord, need live demo of app (mirror app on android phone) 10 mins o present random order. Everyone must present.
+-
